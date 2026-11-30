@@ -20,8 +20,7 @@ except PackageNotFoundError:
 
 def compile_code(source: str, target: str) -> str:
     """use spinach lang to compile spinach code to an other language"""
-    spinachlang.compile_code(code=source, language=target)
-    return f"Compiled {source!r} into {target!r}"
+    return spinachlang.compile_code(code=source, language=target)
 
 
 @strawberry.type
